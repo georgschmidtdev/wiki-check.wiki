@@ -5,6 +5,7 @@ wiki-check ist eine für Chrome entwickelte Extension. Sie ermöglicht dem Websi
 2) Der Nutzer tippt das unbekannte Wort in das Suchfeld der Extension (rechts unten) ein.
 
 In beiden Fällen gibt die Extension die ersten sechs Wikipedia-Artikel aus. Diese werden in einem div, das auf der rechten Seite eingefügt wird, aufgelistet.
+
 Der Nutzer kann sich die Definitionen durchlesen und bei genauerem Interesse auf den darunterstehenden Link klicken. Danach wird er auf die jeweilige Wikipedia-Seite weitergeleitet. Wenn er einen Artikel speichern will, klickt er auf die Diskette links neben dem Begriff. Beim Klick auf das Icon wird ihm eine Liste mit allen gespeicherten Artikeln angezeigt.
 
 # Mitwirkende
