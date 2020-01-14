@@ -47,8 +47,8 @@ Der Product Owner gab uns anhand der Einsteigerextension Beispiele für Tests mi
 * Icon erstellen
 * Icon in Kontextmenü einbinden
 
-## Probleme bei der Entwicklung
-### Kontextmenü
+# Probleme bei der Entwicklung
+## Kontextmenü
 
 Das Kontextmenü fiel uns zunächst schwer. Wir standen vor folgenden Problemen:
 * "Search on Wikipedia" im Kontextmenü war nicht sichbar. 
@@ -56,16 +56,16 @@ Das Kontextmenü fiel uns zunächst schwer. Wir standen vor folgenden Problemen:
 * Nach vielen Versuchen waren Einträge nur sichtbar mithilfe eines komplizierten Codes, den wir nicht richtig verstanden und mit dem wir nicht weiterarbeiten konnten. Google Chrome stellt zwar eine Dokumentation für das Erstellen von Extensions zur Verfügung. Sie ist aber auf einem Niveau für erfahrene Entwickler formuliert. Uns fiel es schwer bis kaum machbar, diese Inhalte abstrakt auf unser Projekt anzuwenden.
 * wie konnten wir den Code refactoren, damit er für uns verständlicher und nutzbar wäre? 
 
-### Wikipedia-Artikel zu gesuchtem Wort ausgeben:
+## Wikipedia-Artikel zu gesuchtem Wort ausgeben:
 Lisa und Kristin passten den ineinander verschachtelten Code aus Sprint 1 so an, dass es für das weitere Coden brauchbarer war. Das kostete so viel Zeit, dass die eigentliche User-Story, nämlich der Durchstich, ohne Georgs Zutun nicht möglich gewesen wäre. 
 
-### Icon-Menü:
+## Icon-Menü:
 die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-Button geklickt hatte. Das führte zu einer unbefriedigten User Experience. 
 
-### Testen:
+## Testen:
 Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome API abhängt, wurde bei jeglichen Tests stehts "Chrome is not defined" ausgegeben. Keiner der Tests funktionierte, weil Jest die chromespezifischen Befehlen nicht kennt. Wir stießen zwar auf sinon und mocks als Testhilfe, konnten mit diesen Helfern aber ohne die Erklärungen des Dozenten nichts anfangen.
 
-## Fazit
+# Fazit
 Das Projekt gestaltete sich schwierig, was vor allem daran lag, dass keiner von uns davor schon einmal mit JavaScript gearbeitet hatte. Wir fühlten uns ins kalte Wasser geworfen. Mit Testen fühlten wir uns oft überfordert. Während des Projekts fanden wir den für uns besten und erfolgreichsten Weg in gemeinsamen Programmiersessions.
 
 Es hätte ein klares Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich bis zum Schluss immer wieder neue Anfoderungen an die Studienarbeit auf. 
