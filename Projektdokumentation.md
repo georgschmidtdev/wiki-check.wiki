@@ -68,7 +68,7 @@ Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome A
 ## Fazit
 Das Projekt gestaltete sich schwierig, was vor allem daran lag, dass keiner von uns davor schon einmal mit JavaScript gearbeitet hatte. Wir fühlten uns ins kalte Wasser geworfen. Mit Testen fühlten wir uns oft überfordert. Während des Projekts fanden wir den für uns besten und erfolgreichsten Weg in gemeinsamen Programmiersessions.
 
-Es hätte ein klares Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich immer wieder neue Anfoderungen an die Studienarbeit auf. 
+Es hätte ein klares Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich bis zum Schluss immer wieder neue Anfoderungen an die Studienarbeit auf. 
 
 
 
