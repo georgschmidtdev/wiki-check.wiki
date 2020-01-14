@@ -55,10 +55,11 @@ Der Product Owner gab uns anhand der Einsteigerextension Beispiele für Tests mi
 * wie konnten wir den Code refactoren, damit er für uns verständlicher und nutzbar wäre? 
 
 ### Wikipedia-Artikel zu gesuchtem Wort ausgeben:
-* Lisa und Kristin passten den ineinander verschachtelten Code aus Sprint 1 so an, dass es für das weitere Coden brauchbarer war. Das kostete so viel Zeit, dass die eigentliche User-Story, nämlich der Durchstich, ohne Georgs Zutun nicht möglich gewesen wäre. 
+Lisa und Kristin passten den ineinander verschachtelten Code aus Sprint 1 so an, dass es für das weitere Coden brauchbarer war. Das kostete so viel Zeit, dass die eigentliche User-Story, nämlich der Durchstich, ohne Georgs Zutun nicht möglich gewesen wäre. 
 
 ### Icon-Menü:
-* die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-Button geklickt hatte. Das führte zu einer unbefriedigten User Experience. 
+die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-Button geklickt hatte. Das führte zu einer unbefriedigten User Experience. 
 
+### Testen:
+Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome API abhängt, wurde bei jeglichen Tests stehts "Chrome is not defined" ausgegeben. Keiner der Tests funktionierte, weil Jest die chromespezifischen Befehlen nicht kennt. Wir stießen zwar auf sinon und mocks als Testhilfe, konnten mit diesen Helfern aber ohne die Erklärungen des Dozenten nichts anfangen.
 
- 
