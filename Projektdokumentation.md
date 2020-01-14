@@ -48,7 +48,9 @@ Der Product Owner gab uns anhand der Einsteigerextension Beispiele für Tests mi
 * Icon in Kontextmenü einbinden
 
 ## Probleme bei der Entwicklung
-### Das Kontextmenü fiel uns zunächst schwer. Wir standen vor folgenden Problemen:
+### Kontextmenü
+
+Das Kontextmenü fiel uns zunächst schwer. Wir standen vor folgenden Problemen:
 * "Search on Wikipedia" im Kontextmenü war nicht sichbar. 
 * Als "Search on Wikipedia" im Kontextmenü sichtbar war, wurden keine Ergebnisse beim Klick darauf geliefert.
 * Nach vielen Versuchen waren Einträge nur sichtbar mithilfe eines komplizierten Codes, den wir nicht richtig verstanden und mit dem wir nicht weiterarbeiten konnten. Google Chrome stellt zwar eine Dokumentation für das Erstellen von Extensions zur Verfügung. Sie ist aber auf einem Niveau für erfahrene Entwickler formuliert. Uns fiel es schwer bis kaum machbar, diese Inhalte abstrakt auf unser Projekt anzuwenden.
@@ -62,4 +64,12 @@ die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-B
 
 ### Testen:
 Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome API abhängt, wurde bei jeglichen Tests stehts "Chrome is not defined" ausgegeben. Keiner der Tests funktionierte, weil Jest die chromespezifischen Befehlen nicht kennt. Wir stießen zwar auf sinon und mocks als Testhilfe, konnten mit diesen Helfern aber ohne die Erklärungen des Dozenten nichts anfangen.
+
+## Fazit
+Das Projekt gestaltete sich schwierig, was vor allem daran lag, dass keiner von uns davor schon einmal mit JavaScript gearbeitet hatte. Wir fühlten uns ins kalte Wasser geworfen. Mit Testen fühlten wir uns oft überfordert. Während des Projekts fanden wir den für uns besten und erfolgreichsten Weg in gemeinsamen Programmiersessions.
+
+Es hätte ein klares Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich immer wieder neue Anfoderungen an die Studienarbeit auf. 
+
+
+
 
