@@ -19,12 +19,14 @@ Ursprünglich wollten wir uns auf eine der beiden Möglichkeiten beschränken, s
 
 ### Sprint 3
 * Wikipedia-Artikel zu gesuchtem Wort ausgeben (User-Story aus Sprint 2). Hierfür fanden wir ein geeignetes Tutorial: https://www.freshman.tech/wikipedia-javascript/
-* Aus dem vorherigen Sprint hatten wir gelernt, dass wir uns mit den User-Stories überfordert gefühlt hatten. Deswegen einigten wir uns, dass wir ab sofort den Umfang für die kommenden Sprints reduzieren wollten. 
+
+Aus dem vorherigen Sprint hatten wir gelernt, dass wir uns mit den User-Stories überfordert gefühlt hatten. Deswegen einigten wir uns, dass wir ab sofort den Umfang für die kommenden Sprints reduzieren wollten. 
 
 ### Sprint 4
 * markierter Text als Suchanfrage
 
 Während dieser zwei Wochen fanden wir aufgrund anderer Hochschulprojekte keine Zeit für Web-Engineering. 
+
 ### Sprint 5
 * markierter Text als Suchanfrage (User-Story aus Sprint 4)
 * Testen
@@ -41,11 +43,12 @@ Der Product Owner gab uns anhand der Einsteigerextension Beispiele für Tests mi
 * Tests schreiben
 * Testabdeckung überprüfen
 * contentScript.JS in mehrere kleinere Files aufteilen, damit das Testen leichter fällt
-* mitHilfe von Webpack die einzelnen JavaScript-Files wieder zusammenführen, damit die Extension in Chrome lauffähig ist
+* mitHilfe von Webpack die einzelnen JavaScript-Files wieder zusammenführen, damit die Extension in Chrome lauffähig ist. Diese Funktionalität haben wir wieder verworfen, da wir die contentScript.JS wieder zusammengeführt haben.
 * Icon-Menü ohne Reload-Button
 * CSS für das Artikel-Ergebnis-Fenster und CSS für die personalisierte Liste anpassen
 * Icon erstellen
 * Icon in Kontextmenü einbinden
+* Illustration erstellen und in das Popup-Menü einbauen
 
 # Probleme bei der Entwicklung
 ## Kontextmenü
@@ -60,15 +63,15 @@ Das Kontextmenü fiel uns zunächst schwer. Wir standen vor folgenden Problemen:
 Lisa und Kristin passten den ineinander verschachtelten Code aus Sprint 1 so an, dass es für das weitere Coden brauchbarer war. Das kostete so viel Zeit, dass die eigentliche User-Story, nämlich der Durchstich, ohne Georgs Zutun nicht möglich gewesen wäre. 
 
 ## Icon-Menü:
-die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-Button geklickt hatte. Das führte zu einer unbefriedigten User Experience. 
+Die gespeicherten Artikel wurden nur angezeigt, wenn man auf einen "neu laden"-Button klickte. Das führte zu einer unbefriedigenden User Experience. 
 
 ## Testen:
-Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome API abhängt, wurde bei jeglichen Tests stehts "Chrome is not defined" ausgegeben. Keiner der Tests funktionierte, weil Jest die chromespezifischen Befehlen nicht kennt. Wir stießen zwar auf sinon und mocks als Testhilfe, konnten mit diesen Helfern aber ohne die Erklärungen des Dozenten nichts anfangen.
+Das Testen fiel uns besonders schwer. Da unsere Extension stark von der Chrome API abhängt, wurde bei jeglichen Tests stehts "Chrome is not defined" ausgegeben. Keiner der Tests funktionierte, weil Jest die chromespezifischen Befehle nicht kennt. Wir stießen zwar auf sinon und mocks als Testhilfe, konnten mit diesen Helfern aber ohne die Erklärungen des Dozenten nichts anfangen.
 
 # Fazit
 Das Projekt gestaltete sich schwierig, was vor allem daran lag, dass keiner von uns davor schon einmal mit JavaScript gearbeitet hatte. Wir fühlten uns ins kalte Wasser geworfen. Mit Testen fühlten wir uns oft überfordert. Während des Projekts fanden wir den für uns besten und erfolgreichsten Weg in gemeinsamen Programmiersessions.
 
-Es hätte ein klares Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich bis zum Schluss immer wieder neue Anfoderungen an die Studienarbeit auf. 
+Es hätte ein klar festgestecktes Ziel für die Studienarbeit gesetzt werden müssen. Aus unserer Sicht war es wenig sinnvoll in jeder Stunde neue Tools vorgestellt zu bekommen, die wir zusätzlich in der Studienarbeit benutzen sollten. Anstelle eines klaren Umfangs addierten sich bis zum Schluss immer wieder neue Anfoderungen an die Studienarbeit auf. 
 
 
 
