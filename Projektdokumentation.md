@@ -5,4 +5,4 @@ Das Background-Script läuft konstant im Hintergrund. Es dient der Einfügung de
 
 
 # popup.js
-Das Popup-Script liest den zuvor gefüllten Speicher aus und setzt die gespeicherten Ergebnisse in die <ul> aus dem popup.html ein.
+Das Popup-Script liest den zuvor gefüllten Speicher aus und setzt die gespeicherten Ergebnisse in die `<ul>` aus dem popup.html ein.
