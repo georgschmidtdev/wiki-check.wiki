@@ -1,5 +1,5 @@
 # background.js
-Das Background-Script läuft konstant im Hintergrund. Es dient der Einfügung des Popup-Menüs. Mit dem BackgroundScript werden  Eintrag und Klick im Kontextmenü ermöglicht. 
+Das Background-Script läuft konstant im Hintergrund. Es dient der Einfügung des Popup-Menüs. Im Background-Script wird außerdem der Eintrag ins Kontextmenü realisiert. Außerdem enthält das Background-Script Listener dafür, dass der Eintrag im Kontextmenü angeklickt wurde sowie dafür, dass die Seite vollständig geladen wurde. Werden die Listener aktiviert, werden jeweils Funktionen ausgeführt, die die Tab-ID sowie eine String-Message an Funktionen im Content-Script übergeben.
 
 # contentScript.js
 Das Content-Script behinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
