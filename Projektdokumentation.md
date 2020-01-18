@@ -39,4 +39,6 @@ Die `function displayResults()` beinhaltet zwei Funktionen:
 Die `function updateWatchList` erstellt ein neues Objekt `newEntry` mit dem Titel und dem Link. Dieses Objekt wird an das Ende der zuvor heruntergeladenen Liste angefügt. Sie wird der `function setWatchlist` überreicht. `function setWatchlist`  stellt sicher, dass die alte Liste im Chrome-Storage gelöscht wird und lädt danach die neue aktualisierte Liste hoch. Dies passiert in `function manageStorage`.
 
 # popup.js
-Das Popup-Script liest den zuvor gefüllten Speicher aus und setzt die gespeicherten Ergebnisse in die `<ul>` aus dem popup.html ein.
+Wird der Chrome-Storage geändert führt das Popup-Script die `function displayWatchList()' aus. 
+Sie übergibt das HTML-Element `watchListWrapper` der gleichnamigen Variablen und liest den Storage aus.
+Zuerst wird die bestehende Liste geleert. Dann wird für jedes gespeicherte Ergebnis in der `<ul>` aus dem popup.html ein neuer Listeneintrag erstellt.
