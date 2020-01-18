@@ -17,7 +17,6 @@ Wenn die JSON-Datei keine Suchergebnisse beinhaltet, wird der Fehler 'No results
 **zu 2.**
 
 Die `function insertWrapper()` fügt die Suchleiste `<form name="searchForm">` und das `<div id="resultWrapper">`, in dem die Ergebnisse ausgegeben werden, ein. Erst danach wird die `function main()` ausgeführt. Sie ergänzt 
-
  2.1 die Suchleiste mit dem Event 'submit' und 
 
  2.2 den Löschen-Button X mit dem Event 'click'. 
@@ -31,6 +30,7 @@ Die `function insertWrapper()` fügt die Suchleiste `<form name="searchForm">` u
 Ein Klick auf das X ruft `function clearResults()` auf.
 
 Die `function displayResults()` beinhaltet zwei Funktionen:
+
  3. für jedes Ergebnis wird `function insertResult()` aufgerufen. Diese fügt das Suchergebnis als HTML-Block ein.
 
  4.  sie löst `function saveArticle()` auf. Der Variable saveButton wird ein Array mit allen Buttons übergeben. Dieses Array ist das Ergebnis der `function assignSaveButtons()`. Für jedes Element in dieser Liste werden Titel und Link zum Wikipedia-Artikel gespeichert. Der aktuelle Inhalt des Chrome-Storage wird heruntergeladen. Das Ergebnis wird der `function updateWatchList()` übergeben.
