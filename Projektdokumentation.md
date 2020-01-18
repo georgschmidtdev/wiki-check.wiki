@@ -7,16 +7,12 @@ Die Funktion `chrome.runtime.onInstalled.addListener(function() {
 createContextMenu("Search on Wikipedia");
 });` Erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search on Wikipedia", wenn die Erweiterung installiert wurde oder Chrome aktualisiert wurde.
 
-`chrome.webNavigation.onCompleted.addListener(function(){
-
-    let tabId;
-    tab = chrome.tabs.query({active: true, currentWindow: true}, function(tab){
-
-        // Run function if variable "tab" is NOT null
-        if(tab){
-            tabId = tab[0].id;
-
-            sendMessage(tabId, "insertWrapper");
+` chrome.webNavigation.onCompleted.addListener(function(){
+let tabId;
+tab = chrome.tabs.query({active: true, currentWindow: true}, function(tab){
+if(tab){
+tabId = tab[0].id;
+sendMessage(tabId, "insertWrapper");
         }
     })
 })`
