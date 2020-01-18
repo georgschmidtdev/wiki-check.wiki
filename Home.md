@@ -1,6 +1,6 @@
 # Was ist wiki-check?
 
-wiki-check ist eine für Chrome entwickelte Extension. Sie ermöglicht dem Webseitebesucher Wikipedia-Inhalte anzuzeigen, ohne die aktuelle Webseite zu verlassen. Er hat dafür zwei Möglichkeiten:
+wiki-check ist eine für Chrome entwickelte Extension. Sie ermöglicht dem Webseitenbesucher Wikipedia-Inhalte anzuzeigen, ohne die aktuelle Webseite zu verlassen. Er hat dafür zwei Möglichkeiten:
 1) Der Nutzer markiert ein ihm unbekanntes Wort. Mit Rechtsklick ruft er das Kontextmenü auf und wählt "Search on Wikipedia".
 2) Der Nutzer tippt das unbekannte Wort in das Suchfeld der Extension (rechts unten) ein.
 
