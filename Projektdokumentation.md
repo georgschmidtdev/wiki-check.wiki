@@ -1,7 +1,7 @@
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
 
-Die Funkton `let savedArticlesList = [];` erzeugt das Array, in dem die gespeicherten Artikel abgelegt werden können.
+Die Funkton `let savedArticlesList = [];` erzeugt das Array, in dem die gespeicherten Artikel abgelegt werden.
 
 Die Funktion `chrome.runtime.onInstalled.addListener(function() {
 createContextMenu("Search on Wikipedia");
