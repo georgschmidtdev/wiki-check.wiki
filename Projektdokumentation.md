@@ -17,9 +17,10 @@ Wenn die JSON-Datei keine Suchergebnisse beinhaltet, wird der Fehler 'No results
 **zu 2.**
 
 Die `function insertWrapper()` fügt die Suchleiste `<form name="searchForm">` und das `<div id="resultWrapper">`, in dem die Ergebnisse ausgegeben werden, ein. Erst danach wird die `function main()` ausgeführt. Sie ergänzt 
- 2.1 die Suchleiste mit dem Event 'submit' und 
 
- 2.2 den Löschen-Button X mit dem Event 'click'. 
+  2.1. die Suchleiste mit dem Event 'submit' und 
+
+  2.2. den Löschen-Button X mit dem Event 'click'. 
 
 **zu 2.1**
 
