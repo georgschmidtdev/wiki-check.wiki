@@ -1,12 +1,27 @@
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
 
-Die Funkton `let savedArticlesList = [];` erzeigt das Array, in dem die gespeicherten Artikel abgelegt werden können.
+Die Funkton `let savedArticlesList = [];` erzeugt das Array, in dem die gespeicherten Artikel abgelegt werden können.
 
 Die Funktion `chrome.runtime.onInstalled.addListener(function() {
+createContextMenu("Search on Wikipedia");
+});` Erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search on Wikipedia", wenn die Erweiterung installiert wurde oder Chrome aktualisiert wurde.
 
-        createContextMenu("Search on Wikipedia");
-});`überprüft, ob die Seite volständig geladen wurde und erzeugt dann einen . Im Background-Script wird außerdem der Eintrag ins Kontextmenü realisiert. Außerdem enthält das Background-Script Listener dafür, dass der Eintrag im Kontextmenü angeklickt wurde sowie dafür, dass die Seite vollständig geladen wurde. Werden die Listener aktiviert, werden jeweils Funktionen ausgeführt, die die Tab-ID sowie eine String-Message an Funktionen im Content-Script übergeben.
+`chrome.webNavigation.onCompleted.addListener(function(){
+
+    let tabId;
+    tab = chrome.tabs.query({active: true, currentWindow: true}, function(tab){
+
+        // Run function if variable "tab" is NOT null
+        if(tab){
+            tabId = tab[0].id;
+
+            sendMessage(tabId, "insertWrapper");
+        }
+    })
+})`
+
+Im Background-Script wird außerdem der Eintrag ins Kontextmenü realisiert. Außerdem enthält das Background-Script Listener dafür, dass der Eintrag im Kontextmenü angeklickt wurde sowie dafür, dass die Seite vollständig geladen wurde. Werden die Listener aktiviert, werden jeweils Funktionen ausgeführt, die die Tab-ID sowie eine String-Message an Funktionen im Content-Script übergeben.
 
 # contentScript.js
 Das Content-Script behinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
