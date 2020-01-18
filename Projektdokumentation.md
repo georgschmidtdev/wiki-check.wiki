@@ -5,20 +5,11 @@ Die Funkton `let savedArticlesList = [];` erzeugt das Array, in dem die gespeich
 
 Die Funktion `chrome.runtime.onInstalled.addListener(function() {
 createContextMenu("Search on Wikipedia");
-});` Erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search on Wikipedia", wenn die Erweiterung installiert wurde oder Chrome aktualisiert wurde.
+});` Führt die Funktion `createContextMenu`aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search on Wikipedia", wenn die Erweiterung installiert wurde oder Chrome aktualisiert wurde.
 
-` chrome.webNavigation.onCompleted.addListener(function(){
+Der Listener `chrome.webNavigation.onCompleted.addListener(function(){` führt die Funktion `sendMessage(tabId, "insertWrapper");` aus, sobald die Webseite geladen wurde. Diese übergibt die Tab-ID sowie die String-Message "insertWrapper" an das Content-Script.
 
-   let tabId;
-   tab = chrome.tabs.query({active: true, currentWindow: true}, function(tab){
-      if(tab){
-      tabId = tab[0].id;
-      sendMessage(tabId, "insertWrapper");
-        }
-    })
-})`
-
-Im Background-Script wird außerdem der Eintrag ins Kontextmenü realisiert. Außerdem enthält das Background-Script Listener dafür, dass der Eintrag im Kontextmenü angeklickt wurde sowie dafür, dass die Seite vollständig geladen wurde. Werden die Listener aktiviert, werden jeweils Funktionen ausgeführt, die die Tab-ID sowie eine String-Message an Funktionen im Content-Script übergeben.
+Der Listener `chrome.contextMenus.onClicked.addListener(function(){` führt die Funktion ` sendMessage(tabId, "contextSearch");` aus, wenn der Eintrag im Kontextmenü angeklickt wurde. Diese übergibt die Tab-ID sowie die String-Message "contextSearch" an das Content-Script.
 
 # contentScript.js
 Das Content-Script behinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
