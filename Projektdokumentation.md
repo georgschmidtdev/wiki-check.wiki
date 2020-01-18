@@ -2,22 +2,40 @@
 Das Background-Script läuft konstant im Hintergrund. Es dient der Einfügung des Popup-Menüs. Mit dem BackgroundScript werden  Eintrag und Klick im Kontextmenü ermöglicht. 
 
 # contentScript.js
-Wenn das contentScript eine Nachricht aus dem Backgound-Script erhält wird die `function receiveMessage` ausgeführt. Dort wird entschieden, ob diese Nachricht gesendet wurde, um den Wrapper einzufügen oder, ob das Kontextmenü geklickt wurde.
+Das Content-Script behinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
 
-Wenn das Kontextmenü geklickt wurde wird die `function fetchResults` mit dem aktuell markierten Text ausgeführt. Diese Funktion erzeugt zu dem Suchbegriff einen Link. Sie sendet einen http-Request an den Link, der eine JSON-Datei zurückliefert. 
-Wenn die JSON-Datei keine Suchergebnisse beinhaltet, wird der Fehler 'no results found' mit Hilfe der `function displayError` ausgegeben. Wenn Sie Ergbenisse enthält wird die `function displayResults` aufgerufen. Der markierte Text wird ständig aktualisiert.
-Im anderen Fall fügt die `function insertWrapper` die Suchleiste `<form name="searchForm">` und das `<div id="resultWrapper">`, in dem die Ergebnisse ausgegeben werden, ein. Erst danach wird die `function main` ausgeführt. Sie fügt zur Suchleiste das Event 'submit' und zum X das Event 'click' hinzu. 
-Bei `let submitEvent = 'submit'`wird die `function handleSubmit(event)`ausgeführt. Der Text aus dem Suchfeld wird dann ebenfalls der `function fetchResults` übergeben. 
-Beim Klick auf das X wird die `function clearResults()`aufgerufen.
-In der `function displayResults` wird für jedes Ergebnis die `function insertResult` aufgerufen. Diese fügt das Suchergebnis als HTML-Block ein.
+Wenn das Content-Script eine Nachricht aus dem Backgound-Script erhält wird die `function receiveMessage()` ausgeführt. Dort wird entschieden,
+ 1. ob das Kontextmenü geklickt wurde, oder,
+ 2. ob diese Nachricht gesendet wurde, um den Wrapper einzufügen.
 
-Außerdem ruft die `function displayResults` die `function saveArticle`auf. Die Variable saveButton wird ein Array mit allen Buttons übergeben. Dieses Array ist das Ergebnis der `function assignSaveButtons`. 
-Für jedes Element in dieser Liste werden der Titel und Link zum Wikipedia-Artikel gespeichert. 
-Der aktuelle Inhalt des Chrome-Storage wird heruntergeladen. Das Ergebnis wird der `function updateWatchList` übergeben.
+**zu 1.**
 
-In der `function updateWatchList` werden mit dem Titel und dem Link ein neues Objekt `newEntry` erstellt. Dieses Objekt wird an das Ende der zuvor heruntergeladenen Liste angefügt.
+Wenn das Kontextmenü geklickt wurde wird die `function fetchResults()` mit dem aktuell markierten Text ausgeführt. Die Variable `selection` wird laufend aktualisiert, wenn der Nutzer Text markiert. `function fetchResults() erzeugt zu dem Suchbegriff einen Link und sendet an ihn einen http-Request, der eine JSON-Datei zurückliefert. 
 
-Der `function setWatchlist` wird das aktualisierte Array übergeben und stellt sicher, dass die alte Liste im Storage gelöscht wird und lädt danach die neue aktualisierte Liste hoch. (`function manageStorage`)
+Wenn die JSON-Datei keine Suchergebnisse beinhaltet, wird der Fehler 'No results found' mit Hilfe der `function displayError()` ausgegeben. Wenn sie Ergebnisse enthält wird die `function displayResults()` aufgerufen. 
+
+**zu 2.**
+
+Die `function insertWrapper()` fügt die Suchleiste `<form name="searchForm">` und das `<div id="resultWrapper">`, in dem die Ergebnisse ausgegeben werden, ein. Erst danach wird die `function main()` ausgeführt. Sie ergänzt 
+
+ 2.1 die Suchleiste mit dem Event 'submit' und 
+
+ 2.2 den Löschen-Button X mit dem Event 'click'. 
+
+**zu 2.1**
+
+`let submitEvent = 'submit'` führt `function handleSubmit(event)` aus. Der Text aus dem Suchfeld wird dann ebenfalls der `function fetchResults()` übergeben.
+
+**zu 2.2** 
+
+Ein Klick auf das X ruft `function clearResults()` auf.
+
+Die `function displayResults()` beinhaltet zwei Funktionen:
+ 3. für jedes Ergebnis wird `function insertResult()` aufgerufen. Diese fügt das Suchergebnis als HTML-Block ein.
+
+ 4.  sie löst `function saveArticle()` auf. Der Variable saveButton wird ein Array mit allen Buttons übergeben. Dieses Array ist das Ergebnis der `function assignSaveButtons()`. Für jedes Element in dieser Liste werden Titel und Link zum Wikipedia-Artikel gespeichert. Der aktuelle Inhalt des Chrome-Storage wird heruntergeladen. Das Ergebnis wird der `function updateWatchList()` übergeben.
+
+Die `function updateWatchList` erstellt ein neues Objekt `newEntry` mit dem Titel und dem Link. Dieses Objekt wird an das Ende der zuvor heruntergeladenen Liste angefügt. Sie wird der `function setWatchlist` überreicht. `function setWatchlist`  stellt sicher, dass die alte Liste im Chrome-Storage gelöscht wird und lädt danach die neue aktualisierte Liste hoch. Dies passiert in `function manageStorage`.
 
 # popup.js
 Das Popup-Script liest den zuvor gefüllten Speicher aus und setzt die gespeicherten Ergebnisse in die `<ul>` aus dem popup.html ein.
