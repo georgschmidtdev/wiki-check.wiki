@@ -32,9 +32,9 @@ Ein Klick auf das X ruft `function clearResults()` auf.
 
 Die `function displayResults()` beinhaltet zwei Funktionen:
 
- 3. für jedes Ergebnis wird `function insertResult()` aufgerufen. Diese fügt das Suchergebnis als HTML-Block ein.
+ 1. für jedes Ergebnis wird `function insertResult()` aufgerufen. Diese fügt das Suchergebnis als HTML-Block ein.
 
- 4.  sie löst `function saveArticle()` auf. Der Variable saveButton wird ein Array mit allen Buttons übergeben. Dieses Array ist das Ergebnis der `function assignSaveButtons()`. Für jedes Element in dieser Liste werden Titel und Link zum Wikipedia-Artikel gespeichert. Der aktuelle Inhalt des Chrome-Storage wird heruntergeladen. Das Ergebnis wird der `function updateWatchList()` übergeben.
+ 2.  sie löst `function saveArticle()` auf. Der Variable saveButton wird ein Array mit allen Buttons übergeben. Dieses Array ist das Ergebnis der `function assignSaveButtons()`. Für jedes Element in dieser Liste werden Titel und Link zum Wikipedia-Artikel gespeichert. Der aktuelle Inhalt des Chrome-Storage wird heruntergeladen. Das Ergebnis wird der `function updateWatchList()` übergeben.
 
 Die `function updateWatchList` erstellt ein neues Objekt `newEntry` mit dem Titel und dem Link. Dieses Objekt wird an das Ende der zuvor heruntergeladenen Liste angefügt. Sie wird der `function setWatchlist` überreicht. `function setWatchlist`  stellt sicher, dass die alte Liste im Chrome-Storage gelöscht wird und lädt danach die neue aktualisierte Liste hoch. Dies passiert in `function manageStorage`.
 
