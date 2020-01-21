@@ -12,7 +12,7 @@ Der Listener `chrome.webNavigation.onCompleted.addListener(function(){` führt d
 Der Listener `chrome.contextMenus.onClicked.addListener(function(){` führt die Funktion ` sendMessage(tabId, "contextSearch");` aus, wenn der Eintrag im Kontextmenü angeklickt wurde. Diese übergibt die Tab-ID sowie die String-Message "contextSearch" an das Content-Script.
 
 # contentScript.js
-Das Content-Script behinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
+Das Content-Script beinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
 
 Wenn das Content-Script eine Nachricht aus dem Backgound-Script erhält wird die `function receiveMessage()` ausgeführt. Dort wird entschieden,
  1. ob das Kontextmenü geklickt wurde, oder,
