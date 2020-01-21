@@ -20,7 +20,7 @@ Wenn das Content-Script eine Nachricht aus dem Backgound-Script erhält wird die
 
 **zu 1.**
 
-Wenn das Kontextmenü geklickt wurde wird die `function fetchResults()` mit dem aktuell markierten Text ausgeführt. Die Variable `selection` wird laufend aktualisiert, wenn der Nutzer Text markiert. `function fetchResults() erzeugt zu dem Suchbegriff einen Link und sendet an ihn einen http-Request, der eine JSON-Datei zurückliefert. 
+Wenn das Kontextmenü geklickt wurde wird die `function fetchResults()` mit dem aktuell markierten Text ausgeführt. Die Variable `selection` wird laufend aktualisiert, wenn der Nutzer Text markiert. `function fetchResults()` erzeugt zu dem Suchbegriff einen Link und sendet an ihn einen http-Request, der eine JSON-Datei zurückliefert. 
 
 Wenn die JSON-Datei keine Suchergebnisse beinhaltet, wird der Fehler 'No results found' mit Hilfe der `function displayError()` ausgegeben. Wenn sie Ergebnisse enthält wird die `function displayResults()` aufgerufen. 
 
