@@ -8,11 +8,6 @@ In beiden Fällen gibt die Extension die ersten sechs Wikipedia-Artikel aus. Die
 
 Der Nutzer kann sich die Definitionen durchlesen und bei genauerem Interesse auf den darunterstehenden Link klicken. Danach wird er auf die jeweilige Wikipedia-Seite weitergeleitet. Wenn er einen Artikel speichern will, klickt er auf die Diskette links neben dem Begriff. Beim Klick auf das Icon wird ihm eine Liste mit allen gespeicherten Artikeln angezeigt.
 
-# Manifest
-
-* icons: für Kontextmenü
-
-* page_action: Icons für Toolbar oben im Browser
 
 # Mitwirkende
 Götz, Lisa (lisagoetz)
