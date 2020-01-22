@@ -1,6 +1,7 @@
 # Manifest
 
-Die Datei manifest.json ist ein Grundbestandteil jeder Chrome-Exrtension. Hier werden verschiedene 
+Die Datei manifest.json ist ein Grundbestandteil jeder Chrome-Exrtension. Hier werden verschiedene Parameter erfasst, die für das Funktionieren und das Veröffentlichen der Extension wichtig sind. Dazu gehört die aktuelle Versionsnummer der Extension, sowie der offizielle Name.
+Außerdem sind in der manifest.json die Berechtigungen (permissions) aufgelistet, die die Extension zum Funktionieren benötigt.
 
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
