@@ -1,3 +1,7 @@
+# Manifest
+
+Die Datei manifest.json ist ein Grundbestandteil jeder Chrome-Exrtension. Hier werden verschiedene 
+
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
 
