@@ -14,14 +14,18 @@ Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die 
 Mit `let savedArticlesList = [];` wird das Array erzeugt, in dem die gespeicherten Artikel abgelegt werden.
 
 Die Funktion `chrome.runtime.onInstalled.addListener(function() {createContextMenu("Search %s on Wikipedia");
-});` Führt die Funktion `createContextMenu`aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
+});` Führt die Funktion **`createContextMenu`** aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
+
+**`createContextMenu`** erzeugt einen Eintrag im Kontextmenü des Browsers.
+Hier ist neben der ID des Eintrags auch definiert, welcher Text als Eintrag angezeigt wird ("title"; wird übergeben aus dem Funktionsaufruf des .onInstalled Listeners). Außerdem wird mit "contexts" definiert, dass der Eintrag nur dann im Kontextmenü angezeigt wird, wenn markierter Text angeklickt wird.
 
 Der Listener `chrome.webNavigation.onCompleted.addListener` führt die Funktion **`messageHandler("insertWrapper", sendMsg)`** aus, sobald die Webseite geladen wurde.
 
-In der Funktion `messageHandler` ist beschrieben, dass (wenn die Tab-ID nicht ungültig ist), die Funktion `sendMsg` ausgeführt wiurd
+Der Listener **`chrome.contextMenus.onClicked.addListener`** führt erneut die Funktion **`message Handler`** aus und übergibt dieses Mal als Argumente den String "context Search" sowie den Funktionsaufruf von `sendMsg`.
 
+In der Funktion `messageHandler` ist beschrieben, dass (wenn die Tab-ID nicht ungültig ist), die Funktion `sendMsg` ausgeführt wird.
 
-Der Listener `chrome.contextMenus.onClicked.addListener(function(){` führt die Funktion ` sendMessage(tabId, "contextSearch");` aus, wenn der Eintrag im Kontextmenü angeklickt wurde. Diese übergibt die Tab-ID sowie die String-Message "contextSearch" an das Content-Script.
+Die Funktion **`sendMsg`** übergibt die Tab-ID sowie die an sie übergebenen Argumente an das Content-Script. 
 
 # contentScript.js
 Das Content-Script beinhaltet die Funktionalitäten der Extension. Im contentScirpt werden die HTML-Elemente erzeugt.
