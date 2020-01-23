@@ -11,13 +11,15 @@ In der manifest.json sind außerdem die Icons für das Plugin-Symbol in der Brow
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
 
-Die Funkton `let savedArticlesList = [];` erzeugt das Array, in dem die gespeicherten Artikel abgelegt werden.
+Mit `let savedArticlesList = [];` wird das Array erzeugt, in dem die gespeicherten Artikel abgelegt werden.
 
-Die Funktion `chrome.runtime.onInstalled.addListener(function() {
-createContextMenu("Search on Wikipedia");
-});` Führt die Funktion `createContextMenu`aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search on Wikipedia", wenn die Erweiterung installiert wurde oder Chrome aktualisiert wurde.
+Die Funktion `chrome.runtime.onInstalled.addListener(function() {createContextMenu("Search %s on Wikipedia");
+});` Führt die Funktion `createContextMenu`aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
 
-Der Listener `chrome.webNavigation.onCompleted.addListener(function(){` führt die Funktion `sendMessage(tabId, "insertWrapper");` aus, sobald die Webseite geladen wurde. Diese übergibt die Tab-ID sowie die String-Message "insertWrapper" an das Content-Script.
+Der Listener `chrome.webNavigation.onCompleted.addListener` führt die Funktion **`messageHandler("insertWrapper", sendMsg)`** aus, sobald die Webseite geladen wurde.
+
+In der Funktion `messageHandler` ist beschrieben, dass (wenn die Tab-ID nicht ungültig ist), die Funktion `sendMsg` ausgeführt wiurd
+
 
 Der Listener `chrome.contextMenus.onClicked.addListener(function(){` führt die Funktion ` sendMessage(tabId, "contextSearch");` aus, wenn der Eintrag im Kontextmenü angeklickt wurde. Diese übergibt die Tab-ID sowie die String-Message "contextSearch" an das Content-Script.
 
