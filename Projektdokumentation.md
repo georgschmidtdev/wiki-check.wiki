@@ -30,7 +30,7 @@ Das Content-Script beinhaltet die Funktionalitäten der Extension. Im contentSci
 
 Wenn das Content-Script eine Nachricht aus dem Backgound-Script erhält wird die `function receiveMessage()` ausgeführt. Dort wird entschieden,
  1. ob das Kontextmenü geklickt wurde, oder,
- 2. ob diese Nachricht gesendet wurde, um den Wrapper einzufügen.
+ 2. ob diese Nachricht gesendet wurde, um den WikiSearchWrapper einzufügen.
 
 **zu 1.**
 
@@ -60,8 +60,8 @@ Die `function displayResults()` beinhaltet zwei Funktionen:
 
  2.  sie löst `function saveArticle()` aus. 
 
-In der `function saveArticle()` wird für jedes Button HTML-Element in saveButtons mit der `function assignSaveListeners()` ein eventListener hinzugefügt. Die `function assignSaveListeners` erstellt für jeden Button der geklickt wurde einen Eintrag für die watchList (im popup.js) und ruft `function clearStorage()` auf.
+In der `function saveArticle()` wird für jedes Button HTML-Element in saveButtons mit der `function assignSaveListeners()` ein eventListener hinzugefügt. Die `function assignSaveListeners` erstellt für jeden Button ,der geklickt wurde, einen Eintrag für die watchList (im popup.js) und ruft `function clearStorage()` auf.
 Die `function clearStorage()` erstellt eine Variable oldWatchList, übergibt dieser die aktuelle watchList und löscht den Chrome Storage. Sie ruft dann als Callback die `function updateStorage()` auf. In dieser wird das Objekt newEntry an das Ende der watchList angefügt und der Chrome Storage aktualisiert.
 
 # popup.js
-Wird der Chrome-Storage geändert führt das popupScript die `function getWatchList()` aus, liest den Storage aus und übergibt das Ergebnis watchList als result an die `function displayArticles()`. Die `function displayArticles()` leert zuerst das Popup-Menü und führt für jedes Element in watchList die `function insertArticle()` aus. Diese `function insertArticle()` erstellt in der `<ul>` aus dem popup.html die Listeneinträge.
+Wird der Chrome-Storage geändert, führt das popupScript die `function getWatchList()` aus, liest den Storage aus und übergibt das Ergebnis watchList als result an die `function displayArticles()`. Die `function displayArticles()` leert zuerst das Popup-Menü und führt für jedes Element in watchList die `function insertArticle()` aus. Diese `function insertArticle()` erstellt in der `<ul>` aus dem popup.html die Listeneinträge.
