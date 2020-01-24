@@ -2,7 +2,7 @@
 
 **contentScript.js** - Georg
 
-**Wikipedia-API einbinden - Georg, Konstantin
+**Wikipedia-API einbinden** - Georg, Konstantin
 
 **Testing** - Georg
 
