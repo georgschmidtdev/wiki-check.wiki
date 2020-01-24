@@ -2,6 +2,8 @@
 
 **contentScript.js** - Georg
 
+**Wikipedia-API einbinden - Georg, Konstantin
+
 **Testing** - Georg
 
 **Styling (CSS, Icon, Illustration)** - Lisa, Kristin
@@ -20,24 +22,6 @@
 
 **Wiki/Dokumentation** - Lisa, Kristin, Konstantin
 
----
-
-**Georg**
-* contentScript.js
-* Testen
-
-**Lisa, Kristin**
-* Styling (CSS, Icon, Illustration)
-* einfache bug-fixes
-* Kontextmenü
-
-**Konstantin**
-* Webpack
-
-**Georg, Lisa, Kristin**
-* personalisierte Liste
-* Icon-Menü
-* Background-Script
 
 Da wir meistens mit Pair-Programming gearbeitet haben, müssen die Commits von Lisa und Kristin immer zusammen gesehen werden. Für die eben aufgelisteten Funktionen von Georg, Lisa und Kristin müssen die Commits auch gemeinsam berücktsichtigt werden.
 
@@ -46,7 +30,8 @@ Zu Beginn des Projekts war die größte Hürde, dass wir wenig bis garkeine Kenn
 
 # wiki-check Schritt für Schritt
 ## Scrum-Verfahren
-Das Scrum-Verfahren wurde vorausgesetzt. Deswegen erarbeiteten wir zu Projektbeginn User-Stories, um die Ziele zu setzen. Anschließend teilten wir die User-Stories auf zweiwöchige Abschnitte auf, in denen sie bearbeitet und unserem Dozenten präsentiert werden sollten. In der Praxis zeigte sich, dass sich das Scrum-Verfahren für uns aufgrund geringer anfänglicher Kenntnisse und weiterer Studienmodule als unpraktisch erwieß. Deswegen ließen wir Daily-Scrums wegfallen und reduzierten den Umfang unserer Extension.
+Das Scrum-Verfahren wurde vorausgesetzt. Deswegen erarbeiteten wir zu Projektbeginn User-Stories, um die Ziele zu setzen. Anschließend teilten wir die User-Stories auf zweiwöchige Abschnitte auf, in denen sie bearbeitet und unserem Dozenten präsentiert werden sollten. In der Praxis zeigte sich, dass sich das Scrum-Verfahren für uns aufgrund geringer anfänglicher Kenntnisse und weiterer Studienmodule als unpraktisch erwieß. Deswegen ließen wir Daily-Scrums wegfallen und reduzierten den Umfang unserer Extension. Wir trafen uns regelmäßig zu viert, um gemeinsam am Projekt zu arbeiten.
+
 ## User-Stories (nach Reihenfolge der Sprints)
 ### Sprint 1
 
