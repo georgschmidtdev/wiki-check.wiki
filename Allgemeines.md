@@ -4,12 +4,12 @@
 * Testen
 
 **Lisa, Kristin**
-*Styling (CSS, Icon, Illustration)
-*einfache bug-fixes
-*Kontextmenü
+* Styling (CSS, Icon, Illustration)
+* einfache bug-fixes
+* Kontextmenü
 
 **Konstantin**
-*Webpack
+* Webpack
 
 **Georg, Lisa, Kristin**
 * personalisierte Liste
