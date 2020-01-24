@@ -16,6 +16,8 @@
 * Icon-Menü
 * Background-Script
 
+Da wir meistens mit Pair-Programming gearbeitet haben, müssen die Commits von Lisa und Kristin immer zusammen gesehen werden. Für die eben aufgelisteten Funktionen von Georg, Lisa und Kristin müssen die Commits auch gemeinsam berücktsichtigt werden.
+
 # Herangehensweise
 Zu Beginn des Projekts war die größte Hürde, dass wir wenig bis garkeine Kenntnisse von Javascript hatten. Obwohl in der Vorlesung verschiedene Frameworks behandelt wurden, entschieden wir uns gegen diese. Unsere Extension baut stattdessen auf reines VanillaJS, denn wir wollten uns auf das Erlenen von JavaScript beschränken.
 
