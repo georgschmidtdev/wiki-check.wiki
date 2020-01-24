@@ -1,12 +1,10 @@
 # Manifest
 
-Die Datei manifest.json ist ein Grundbestandteil jeder Chrome-Extension. Hier werden verschiedene Parameter erfasst, die für das Funktionieren und das Veröffentlichen der Extension wichtig sind. Dazu gehört die aktuelle Versionsnummer der Extension sowie der offizielle Name.
+Die Datei `manifest.json` ist ein Grundbestandteil jeder Chrome-Extension. In ihr werden verschiedene Parameter erfasst, die für die Funktion wichtig sind. Dazu gehören auch die permissions (Berechtigungen), wie z.B. `contextMenus`. Dadurch erhält die Extension Zugriff auf die chrome.contextMenus API, um einen Eintrag im Kontextmenü hinzuzufügen.
 
-Außerdem sind in der manifest.json die Berechtigungen (permissions) aufgelistet, die die Extension zum Funktionieren benötigt, beispielsweise die permission `contextMenus` , die Zugriff auf die chrome.contextMenus API ermöglicht, um einen Eintrag im Kontextmenü hinzuzufügen.
+Außerdem sind hier Content-Script und Background-Script verlinkt. Sie werden von Chrome vorgegeben, um eine Extension zu erzeugen. Im Folgenden werden Sie näher erläutert.
 
-Außerdem sind hier alle Content-Scripts aufgelistet und verlinkt (diese enthalten verschiedene Funktionen sowie CSS Stylesheets). Auch das Background-Script, das jede Chrome-Extension benötigt, ist hier verlinkt.
-
-In der manifest.json sind außerdem die Icons für das Plugin-Symbol in der Browserleiste sowie für den Eintrag im Kontextmenü in verschiedenen Auflösungen verlinkt.
+Zusätzlich sind in der manifest.json die Icons für das Plugin-Symbol in der Browserleiste sowie für den Eintrag im Kontextmenü in verschiedenen Auflösungen hinterlegt.
 
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
