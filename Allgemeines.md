@@ -1,4 +1,27 @@
 # Aufgabenverteilung
+
+**contentScript.js** - Georg
+
+**Testing** - Georg
+
+**Styling (CSS, Icon, Illustration)** - Lisa, Kristin
+
+**einfache Bugfixes** - Lisa, Kristin
+
+**Webpack** - Konstantin
+
+**Kontextmenü** - Lisa, Kristin
+
+**personalisierte Liste** - Lisa, Kristin, Georg
+
+**Icon-Menü** - Lisa, Kristin, Georg
+
+**Background-Script** - Lisa, Kristin, Georg
+
+**Wiki/Dokumentation** - Lisa, Kristin, Konstantin
+
+---
+
 **Georg**
 * contentScript.js
 * Testen
