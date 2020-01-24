@@ -12,10 +12,10 @@ Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die 
 Mit `let savedArticlesList = [];` wird das Array erzeugt, in dem die gespeicherten Artikel abgelegt werden.
 
 Die Funktion `chrome.runtime.onInstalled.addListener(function() {createContextMenu("Search %s on Wikipedia");
-});` Führt die Funktion **`createContextMenu`** aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
+});` führt die Funktion **`createContextMenu`** aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
 
 **`createContextMenu`** erzeugt einen Eintrag im Kontextmenü des Browsers.
-Hier ist neben der ID des Eintrags auch definiert, welcher Text als Eintrag angezeigt wird ("title"; wird übergeben aus dem Funktionsaufruf des .onInstalled Listeners). Außerdem wird mit "contexts" definiert, dass der Eintrag nur dann im Kontextmenü angezeigt wird, wenn markierter Text angeklickt wird.
+Hier ist neben der ID des Eintrags auch definiert, welcher Text als Eintrag angezeigt wird ("title"; wird übergeben aus dem Funktionsaufruf des .onInstalled Listeners). Außerdem wird mit "contexts" definiert, dass der Eintrag nur dann im Kontextmenü angezeigt wird, wenn Text markiert wird.
 
 Der Listener `chrome.webNavigation.onCompleted.addListener` führt die Funktion **`messageHandler("insertWrapper", sendMsg)`** aus, sobald die Webseite geladen wurde.
 
