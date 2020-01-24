@@ -1,3 +1,21 @@
+# Aufgabenverteilung
+**Georg**
+* contentScript.js
+* Testen
+
+**Lisa, Kristin**
+*Styling (CSS, Icon, Illustration)
+*einfache bug-fixes
+*Kontextmenü
+
+**Konstantin**
+*Webpack
+
+**Georg, Lisa, Kristin**
+* personalisierte Liste
+* Icon-Menü
+* Background-Script
+
 # Herangehensweise
 Zu Beginn des Projekts war die größte Hürde, dass wir wenig bis garkeine Kenntnisse von Javascript hatten. Obwohl in der Vorlesung verschiedene Frameworks behandelt wurden, entschieden wir uns gegen diese. Unsere Extension baut stattdessen auf reines VanillaJS, denn wir wollten uns auf das Erlenen von JavaScript beschränken.
 
