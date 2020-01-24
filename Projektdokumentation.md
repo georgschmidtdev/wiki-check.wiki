@@ -1,17 +1,19 @@
 # Manifest
 
-Die Datei `manifest.json` ist ein Grundbestandteil jeder Chrome-Extension. In ihr werden verschiedene Parameter erfasst, die für die Funktion wichtig sind. Dazu gehören auch die permissions (Berechtigungen), wie z.B. `contextMenus`. Dadurch erhält die Extension Zugriff auf die chrome.contextMenus API, um einen Eintrag im Kontextmenü hinzuzufügen.
+Die Datei `manifest.json` ist ein Grundbestandteil jeder Chrome-Extension. In ihr werden verschiedene Parameter erfasst, die für die Funktion wichtig sind. Dazu gehören auch die permissions (Berechtigungen), wie z.B. `contextMenus`, durch die dem Plugin ermöglicht wird, dem Kontextmenü Einträge hinzuzufügen.
 
-Außerdem sind hier Content-Script und Background-Script verlinkt. Sie werden von Chrome vorgegeben, um eine Extension zu erzeugen. Im Folgenden werden Sie näher erläutert.
+Auch Informationen wie der Name der Extension sowie die aktuelle Versionsnummer werden in der manifest.json erfasst.
 
-Zusätzlich sind in der manifest.json die Icons für das Plugin-Symbol in der Browserleiste sowie für den Eintrag im Kontextmenü in verschiedenen Auflösungen hinterlegt.
+Außerdem sind hier auch das Content-Script und das Background-Script verlinkt. Diese werden benötigt, um eine valide und lauffähige Extension zu erzeugen. Im Folgenden werden Sie näher erläutert.
+
+Zusätzlich sind in der manifest.json die Icons für das Plugin-Symbol in der Browserleiste sowie für den Eintrag im Kontextmenü in verschiedenen Auflösungen verlinkt.
 
 # background.js
 Das Background-Script läuft konstant im Hintergrund. Es enthält Listener, die verschiedene Events abfragen, außerdem stellt es Basisfunktionalitäten wie den Eintrag ins Kontextmenü zur Verfügung.
 
-Mit `let savedArticlesList = [];` wird das Array erzeugt, in dem die gespeicherten Artikel abgelegt werden.
+Mit **`let savedArticlesList = [];`** wird das Array erzeugt, in dem die gespeicherten Artikel abgelegt werden.
 
-Die Funktion `chrome.runtime.onInstalled.addListener(function() {createContextMenu("Search %s on Wikipedia");
+Der Funktionsaufruf `chrome.runtime.onInstalled.addListener(function() {createContextMenu("Search %s on Wikipedia");
 });` führt die Funktion **`createContextMenu`** aus und erzeugt einen Eintrag im Kontextmenü mit der Beschriftung "Search [markierter Begriff] on Wikipedia", wenn die Erweiterung installiert oder Chrome aktualisiert wurde.
 
 **`createContextMenu`** erzeugt einen Eintrag im Kontextmenü des Browsers.
@@ -21,7 +23,7 @@ Der Listener `chrome.webNavigation.onCompleted.addListener` führt die Funktion 
 
 Der Listener **`chrome.contextMenus.onClicked.addListener`** führt erneut die Funktion **`message Handler`** aus und übergibt dieses Mal als Argumente den String "context Search" sowie den Funktionsaufruf von `sendMsg`.
 
-In der Funktion `messageHandler` ist beschrieben, dass (wenn die Tab-ID nicht ungültig ist), die Funktion `sendMsg` ausgeführt wird.
+In der Funktion **`messageHandler`** ist beschrieben, dass (wenn die Tab-ID nicht ungültig ist), die Funktion `sendMsg` ausgeführt wird.
 
 Die Funktion **`sendMsg`** übergibt die Tab-ID sowie die an sie übergebenen Argumente an das Content-Script. 
 
